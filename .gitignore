@@ -1,0 +1,24 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.venv_local/
+.pytest_cache/
+
+# Secrets & environment
+.env
+.streamlit/secrets.toml
+
+# Generated runtime cache
+data/processed/llm_classification_cache.json
+
+# Original assignment brief and discovery transcript (excluded from public repo)
+Discovery_Call_Transcript_26Nov.txt
+Hawky_PM_FDE_Assignment_26Nov.pdf
+
+# Temporary screenshots & logs
+*.png
+*.log
+Thumbs.db
+.DS_Store

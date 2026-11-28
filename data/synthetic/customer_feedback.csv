@@ -1,0 +1,150 @@
+feedback_id,order_id,order_item_id,feedback_date,feedback_source,feedback_text,customer_sentiment
+FB-0001,ORD-1001,,2026-09-18,Phone Call Log,"Nice stitching overall, however the Sage Green shade doesn't match the bright tone shown on Instagram.",Negative
+FB-0002,ORD-1001,OI-1001-1,2026-09-20,WhatsApp Support,Following up on reverse pickup schedule for the return.,Neutral
+FB-0003,ORD-1003,OI-1003-4,2026-04-17,Freshdesk Ticket,Colour looks quite different from the influencer reel I bought from — much duller in person.,Negative
+FB-0004,ORD-1007,OI-1007-8,2026-08-31,WhatsApp Support,Laptop doesn't fit properly with the charger pouch inside; the ad carousel showed a 16 inch fitting smoothly.,Negative
+FB-0005,ORD-1009,OI-1009-10,2026-05-22,Freshdesk Ticket,"Thought the laptop sleeve was missing until support explained it opens from the rear zip, but already bought another bag.",Neutral
+FB-0006,ORD-1012,OI-1012-14,2026-07-17,WhatsApp Support,"Didn't like the feel once it arrived, returning unused.",Neutral
+FB-0007,ORD-1013,OI-1013-15,2026-08-06,Freshdesk Ticket,"Didn't like the feel once it arrived, returning unused.",Neutral
+FB-0008,ORD-1013,OI-1013-16,2026-08-03,Freshdesk Ticket,Colour looks quite different from the influencer reel I bought from — much duller in person.,Negative
+FB-0009,ORD-1013,OI-1013-16,2026-08-05,WhatsApp Support,Following up on reverse pickup schedule for the return.,Neutral
+FB-0010,ORD-1015,OI-1015-18,2026-05-16,Marketplace Review,Dimension photo helped me pick the right size on the first try. Very happy with the finish.,Positive
+FB-0011,ORD-1022,OI-1022-26,2026-06-18,Marketplace Review,Colour looks quite different from the influencer reel I bought from — much duller in person.,Negative
+FB-0012,ORD-1026,OI-1026-31,2026-04-19,WhatsApp Support,Not what I needed right now.,Neutral
+FB-0013,ORD-1028,OI-1028-33,2026-07-23,Marketplace Review,Bought this for my son's school term after owning a Breltz bag earlier. Zips and fabric feel solid.,Positive
+FB-0014,ORD-1032,OI-1032-37,2026-06-13,Marketplace Review,Colour looks quite different from the influencer reel I bought from — much duller in person.,Negative
+FB-0015,ORD-1033,OI-1033-38,2026-07-30,Freshdesk Ticket,"Didn't like the feel once it arrived, returning unused.",Neutral
+FB-0016,ORD-1035,OI-1035-40,2026-07-27,Post-Purchase Survey,Bought this for my son's school term after owning a Breltz bag earlier. Zips and fabric feel solid.,Positive
+FB-0017,ORD-1036,OI-1036-41,2026-07-31,WhatsApp Support,Bought this for my son's school term after owning a Breltz bag earlier. Zips and fabric feel solid.,Positive
+FB-0018,ORD-1039,,2026-09-18,Phone Call Log,Capacity feels closer to 22-24L than 28L once the padded laptop section takes up space.,Negative
+FB-0019,ORD-1045,,2026-07-17,Phone Call Log,Expected more internal depth for weekend clothes. The bag looked much roomier in the reel.,Negative
+FB-0020,ORD-1055,OI-1055-60,2026-05-24,Post-Purchase Survey,Dimension photo helped me pick the right size on the first try. Very happy with the finish.,Positive
+FB-0021,ORD-1060,OI-1060-65,2026-07-05,Post-Purchase Survey,Dimension photo helped me pick the right size on the first try. Very happy with the finish.,Positive
+FB-0022,ORD-1061,OI-1061-67,2026-08-11,WhatsApp Support,"Two issues: my 16-inch laptop pushes hard against the zipper, and the Obsidian Black looks much greyer than the ad.",Negative
+FB-0023,ORD-1063,OI-1063-69,2026-04-27,WhatsApp Support,Not what I needed right now.,Neutral
+FB-0024,ORD-1065,OI-1065-71,2026-09-28,Post-Purchase Survey,"Great build quality on the Commuter 28L, my 14-inch laptop fits comfortably and straps feel padded.",Positive
+FB-0025,ORD-1068,OI-1068-74,2026-06-02,WhatsApp Support,Outer carton was crushed on arrival and the side bottle mesh has a small tear near the seam.,Negative
+FB-0026,ORD-1070,OI-1070-76,2026-05-20,WhatsApp Support,Bought this for my son's school term after owning a Breltz bag earlier. Zips and fabric feel solid.,Positive
+FB-0027,ORD-1075,OI-1075-82,2026-08-14,Marketplace Review,"Great build quality on the Everyday 22L, my 14-inch laptop fits comfortably and straps feel padded.",Positive
+FB-0028,ORD-1082,OI-1082-89,2026-09-19,Marketplace Review,Bought this for my son's school term after owning a Breltz bag earlier. Zips and fabric feel solid.,Positive
+FB-0029,ORD-1083,OI-1083-90,2026-09-04,Freshdesk Ticket,"Ordered the Commuter 28L thinking my 16-inch MacBook Pro would slide in easily, but the laptop compartment is too tight and the zip strains when closing.",Negative
+FB-0030,ORD-1084,OI-1084-91,2026-04-27,Marketplace Review,Dimension photo helped me pick the right size on the first try. Very happy with the finish.,Positive
+FB-0031,ORD-1086,OI-1086-93,2026-07-26,WhatsApp Support,Bought this for my son's school term after owning a Breltz bag earlier. Zips and fabric feel solid.,Positive
+FB-0032,ORD-1089,OI-1089-96,2026-08-06,WhatsApp Support,Not what I needed right now.,Neutral
+FB-0033,ORD-1092,OI-1092-99,2026-09-30,Freshdesk Ticket,Ordered two colours to compare at home and keeping the other one.,Neutral
+FB-0034,ORD-1097,OI-1097-106,2026-05-11,Freshdesk Ticket,Not what I needed right now.,Neutral
+FB-0035,ORD-1101,OI-1101-112,2026-04-27,Marketplace Review,"Two issues: my 16-inch laptop pushes hard against the zipper, and the Dusty Rose looks much greyer than the ad.",Negative
+FB-0036,ORD-1104,OI-1104-115,2026-09-16,Post-Purchase Survey,Dimension photo helped me pick the right size on the first try. Very happy with the finish.,Positive
+FB-0037,ORD-1112,OI-1112-124,2026-06-21,Post-Purchase Survey,"Great build quality on the Commuter 28L, my 14-inch laptop fits comfortably and straps feel padded.",Positive
+FB-0038,ORD-1114,OI-1114-126,2026-06-25,WhatsApp Support,Dimension photo helped me pick the right size on the first try. Very happy with the finish.,Positive
+FB-0039,ORD-1115,OI-1115-127,2026-07-21,WhatsApp Support,My 15.6 inch Dell workstation barely squeezes into the padded sleeve. Had to force the corners.,Negative
+FB-0040,ORD-1117,OI-1117-129,2026-08-18,WhatsApp Support,"Smaller inside than the 'what's in my bag' video made it look, plus the colour feels flatter in daylight.",Negative
+FB-0041,ORD-1125,OI-1125-137,2026-08-24,Marketplace Review,Laptop doesn't fit properly with the charger pouch inside; the ad carousel showed a 16 inch fitting smoothly.,Negative
+FB-0042,ORD-1127,OI-1127-139,2026-05-10,Marketplace Review,"Great build quality on the Commuter 28L, my 14-inch laptop fits comfortably and straps feel padded.",Positive
+FB-0043,ORD-1137,,2026-05-26,Phone Call Log,"Two issues: my 16-inch laptop pushes hard against the zipper, and the Sage Green looks much greyer than the ad.",Negative
+FB-0044,ORD-1139,OI-1139-152,2026-09-13,WhatsApp Support,"Great build quality on the Junior Scholar 16L, my 14-inch laptop fits comfortably and straps feel padded.",Positive
+FB-0045,ORD-1143,OI-1143-156,2026-09-03,Marketplace Review,Dimension photo helped me pick the right size on the first try. Very happy with the finish.,Positive
+FB-0046,ORD-1148,OI-1148-161,2026-09-30,WhatsApp Support,Dimension photo helped me pick the right size on the first try. Very happy with the finish.,Positive
+FB-0047,ORD-1149,OI-1149-162,2026-06-04,Marketplace Review,Laptop doesn't fit properly with the charger pouch inside; the ad carousel showed a 16 inch fitting smoothly.,Negative
+FB-0048,ORD-1151,OI-1151-165,2026-07-21,WhatsApp Support,The Sage Green looks way more muted grey-brown in indoor light than the warm reel photos.,Negative
+FB-0049,ORD-1154,OI-1154-168,2026-06-14,Marketplace Review,"Two issues: my 16-inch laptop pushes hard against the zipper, and the Sage Green looks much greyer than the ad.",Negative
+FB-0050,ORD-1156,OI-1156-170,2026-06-09,WhatsApp Support,Courier delayed delivery by 5 days past my trip departure date so I had to return it unused.,Negative
+FB-0051,ORD-1158,OI-1158-172,2026-04-17,Freshdesk Ticket,"Ordered the Commuter 28L thinking my 16-inch MacBook Pro would slide in easily, but the laptop compartment is too tight and the zip strains when closing.",Negative
+FB-0052,ORD-1159,OI-1159-174,2026-05-05,Freshdesk Ticket,Laptop doesn't fit properly with the charger pouch inside; the ad carousel showed a 16 inch fitting smoothly.,Negative
+FB-0053,ORD-1161,OI-1161-176,2026-04-18,Marketplace Review,Received the wrong colour variant (Navy instead of Black) in the parcel.,Negative
+FB-0054,ORD-1162,OI-1162-177,2026-07-25,Freshdesk Ticket,Not what I needed right now.,Neutral
+FB-0055,ORD-1163,OI-1163-178,2026-09-30,WhatsApp Support,Bag structure is much stiffer and flatter than the soft silhouette shown in the marketplace photos.,Negative
+FB-0056,ORD-1170,OI-1170-185,2026-07-04,Marketplace Review,Dimension photo helped me pick the right size on the first try. Very happy with the finish.,Positive
+FB-0057,ORD-1172,OI-1172-187,2026-09-14,WhatsApp Support,Dimension photo helped me pick the right size on the first try. Very happy with the finish.,Positive
+FB-0058,ORD-1173,OI-1173-188,2026-08-22,Freshdesk Ticket,Laptop doesn't fit properly with the charger pouch inside; the ad carousel showed a 16 inch fitting smoothly.,Negative
+FB-0059,ORD-1174,OI-1174-189,2026-05-02,Marketplace Review,"Didn't like the feel once it arrived, returning unused.",Neutral
+FB-0060,ORD-1180,OI-1180-195,2026-08-04,Post-Purchase Survey,"Great build quality on the Everyday 22L, my 14-inch laptop fits comfortably and straps feel padded.",Positive
+FB-0061,ORD-1188,OI-1188-204,2026-08-29,WhatsApp Support,"Nice stitching overall, however the Sage Green shade doesn't match the bright tone shown on Instagram.",Negative
+FB-0062,ORD-1192,OI-1192-208,2026-09-30,Post-Purchase Survey,Bought this for my son's school term after owning a Breltz bag earlier. Zips and fabric feel solid.,Positive
+FB-0063,ORD-1193,OI-1193-209,2026-06-02,Freshdesk Ticket,Ordered two colours to compare at home and keeping the other one.,Neutral
+FB-0064,ORD-1197,OI-1197-214,2026-08-01,WhatsApp Support,"Nice stitching overall, however the Sage Green shade doesn't match the bright tone shown on Instagram.",Negative
+FB-0065,ORD-1199,OI-1199-216,2026-09-02,WhatsApp Support,Colour looks quite different from the influencer reel I bought from — much duller in person.,Negative
+FB-0066,ORD-1204,OI-1204-221,2026-09-30,WhatsApp Support,Not what I needed right now.,Neutral
+FB-0067,ORD-1205,,2026-08-05,Phone Call Log,Not what I needed right now.,Neutral
+FB-0068,ORD-1207,OI-1207-224,2026-09-30,WhatsApp Support,Dimension photo helped me pick the right size on the first try. Very happy with the finish.,Positive
+FB-0069,ORD-1211,,2026-07-02,Phone Call Log,Received the wrong colour variant (Navy instead of Black) in the parcel.,Negative
+FB-0070,ORD-1212,OI-1212-229,2026-06-30,WhatsApp Support,Bought this for my son's school term after owning a Breltz bag earlier. Zips and fabric feel solid.,Positive
+FB-0071,ORD-1217,OI-1217-234,2026-06-08,Freshdesk Ticket,"Nice stitching overall, however the Dusty Rose shade doesn't match the bright tone shown on Instagram.",Negative
+FB-0072,ORD-1218,OI-1218-235,2026-06-12,Marketplace Review,Colour looks quite different from the influencer reel I bought from — much duller in person.,Negative
+FB-0073,ORD-1221,OI-1221-238,2026-06-24,Freshdesk Ticket,Bag structure is much stiffer and flatter than the soft silhouette shown in the marketplace photos.,Negative
+FB-0074,ORD-1223,OI-1223-240,2026-06-09,Freshdesk Ticket,"Ordered the Commuter 28L thinking my 16-inch MacBook Pro would slide in easily, but the laptop compartment is too tight and the zip strains when closing.",Negative
+FB-0075,ORD-1227,OI-1227-244,2026-05-25,Post-Purchase Survey,Dimension photo helped me pick the right size on the first try. Very happy with the finish.,Positive
+FB-0076,ORD-1228,,2026-09-29,Phone Call Log,"Saw the creator video packing a laptop, lunchbox and jacket into the Commuter 28L, but in real life it feels noticeably smaller and bulky once a tiffin box goes in.",Negative
+FB-0077,ORD-1229,OI-1229-246,2026-05-08,Freshdesk Ticket,Received the wrong colour variant (Navy instead of Black) in the parcel.,Negative
+FB-0078,ORD-1230,OI-1230-247,2026-05-18,Freshdesk Ticket,Couldn't figure out where the rain cover pocket or luggage pass-through strap is — instructions weren't clear.,Neutral
+FB-0079,ORD-1232,,2026-07-04,Phone Call Log,"Nice stitching overall, however the Sage Green shade doesn't match the bright tone shown on Instagram.",Negative
+FB-0080,ORD-1234,,2026-09-30,Phone Call Log,Capacity feels closer to 22-24L than 28L once the padded laptop section takes up space.,Negative
+FB-0081,ORD-1238,OI-1238-255,2026-04-16,Marketplace Review,Dimension photo helped me pick the right size on the first try. Very happy with the finish.,Positive
+FB-0082,ORD-1241,OI-1241-259,2026-05-01,WhatsApp Support,Not what I needed right now.,Neutral
+FB-0083,ORD-1242,OI-1242-260,2026-04-24,Freshdesk Ticket,"Nice stitching overall, however the Sage Green shade doesn't match the bright tone shown on Instagram.",Negative
+FB-0084,ORD-1242,OI-1242-260,2026-04-26,WhatsApp Support,Following up on reverse pickup schedule for the return.,Neutral
+FB-0085,ORD-1250,OI-1250-269,2026-07-22,WhatsApp Support,Bought this for my son's school term after owning a Breltz bag earlier. Zips and fabric feel solid.,Positive
+FB-0086,ORD-1267,OI-1267-288,2026-07-20,Marketplace Review,Dimension photo helped me pick the right size on the first try. Very happy with the finish.,Positive
+FB-0087,ORD-1270,OI-1270-291,2026-04-09,Marketplace Review,"Ordered the Commuter 28L thinking my 16-inch MacBook Pro would slide in easily, but the laptop compartment is too tight and the zip strains when closing.",Negative
+FB-0088,ORD-1271,OI-1271-292,2026-08-21,Marketplace Review,Courier delayed delivery by 5 days past my trip departure date so I had to return it unused.,Negative
+FB-0089,ORD-1273,OI-1273-294,2026-08-15,WhatsApp Support,"Great build quality on the Commuter 28L, my 14-inch laptop fits comfortably and straps feel padded.",Positive
+FB-0090,ORD-1275,OI-1275-296,2026-06-20,WhatsApp Support,"Great build quality on the Junior Scholar 16L, my 14-inch laptop fits comfortably and straps feel padded.",Positive
+FB-0091,ORD-1277,OI-1277-299,2026-06-19,Freshdesk Ticket,Ordered two colours to compare at home and keeping the other one.,Neutral
+FB-0092,ORD-1278,OI-1278-301,2026-08-07,WhatsApp Support,Received the wrong colour variant (Navy instead of Black) in the parcel.,Negative
+FB-0093,ORD-1279,OI-1279-302,2026-07-16,WhatsApp Support,Bought this for my son's school term after owning a Breltz bag earlier. Zips and fabric feel solid.,Positive
+FB-0094,ORD-1284,OI-1284-308,2026-08-01,Freshdesk Ticket,Ordered two colours to compare at home and keeping the other one.,Neutral
+FB-0095,ORD-1284,OI-1284-308,2026-08-03,WhatsApp Support,Following up on reverse pickup schedule for the return.,Neutral
+FB-0096,ORD-1288,OI-1288-312,2026-07-29,Freshdesk Ticket,Courier delayed delivery by 5 days past my trip departure date so I had to return it unused.,Negative
+FB-0097,ORD-1294,OI-1294-319,2026-04-21,WhatsApp Support,Not what I needed right now.,Neutral
+FB-0098,ORD-1294,OI-1294-319,2026-04-23,WhatsApp Support,Following up on reverse pickup schedule for the return.,Neutral
+FB-0099,ORD-1298,OI-1298-323,2026-05-18,WhatsApp Support,Dimension photo helped me pick the right size on the first try. Very happy with the finish.,Positive
+FB-0100,ORD-1305,,2026-05-09,Phone Call Log,"Saw the creator video packing a laptop, lunchbox and jacket into the Everyday 22L, but in real life it feels noticeably smaller and bulky once a tiffin box goes in.",Negative
+FB-0101,ORD-1308,OI-1308-334,2026-09-29,Freshdesk Ticket,Not what I needed right now.,Neutral
+FB-0102,ORD-1313,OI-1313-339,2026-07-13,Freshdesk Ticket,"Nice stitching overall, however the Dusty Rose shade doesn't match the bright tone shown on Instagram.",Negative
+FB-0103,ORD-1315,OI-1315-341,2026-06-27,Marketplace Review,"Great build quality on the Commuter 28L, my 14-inch laptop fits comfortably and straps feel padded.",Positive
+FB-0104,ORD-1316,OI-1316-342,2026-08-28,Freshdesk Ticket,Not what I needed right now.,Neutral
+FB-0105,ORD-1316,OI-1316-343,2026-09-03,Freshdesk Ticket,"Received the slimmer built-in sleeve model, whereas the Myntra listing photos showed a removable zip-in sleeve.",Negative
+FB-0106,ORD-1317,OI-1317-344,2026-05-31,Freshdesk Ticket,Ordered two colours to compare at home and keeping the other one.,Neutral
+FB-0107,ORD-1317,OI-1317-345,2026-06-08,Freshdesk Ticket,"Didn't like the feel once it arrived, returning unused.",Neutral
+FB-0108,ORD-1324,OI-1324-352,2026-09-30,Marketplace Review,Dimension photo helped me pick the right size on the first try. Very happy with the finish.,Positive
+FB-0109,ORD-1327,OI-1327-355,2026-05-31,Marketplace Review,Dimension photo helped me pick the right size on the first try. Very happy with the finish.,Positive
+FB-0110,ORD-1330,OI-1330-358,2026-09-11,WhatsApp Support,Colour looks quite different from the influencer reel I bought from — much duller in person.,Negative
+FB-0111,ORD-1331,OI-1331-359,2026-05-01,WhatsApp Support,"Great build quality on the Commuter 28L, my 14-inch laptop fits comfortably and straps feel padded.",Positive
+FB-0112,ORD-1335,OI-1335-363,2026-09-30,Freshdesk Ticket,Not what I needed right now.,Neutral
+FB-0113,ORD-1351,OI-1351-379,2026-06-09,Freshdesk Ticket,Courier delayed delivery by 5 days past my trip departure date so I had to return it unused.,Negative
+FB-0114,ORD-1356,OI-1356-384,2026-09-09,Marketplace Review,Couldn't figure out where the rain cover pocket or luggage pass-through strap is — instructions weren't clear.,Neutral
+FB-0115,ORD-1357,OI-1357-385,2026-05-07,Marketplace Review,"Great build quality on the Commuter 28L, my 14-inch laptop fits comfortably and straps feel padded.",Positive
+FB-0116,ORD-1368,OI-1368-398,2026-06-25,Marketplace Review,Courier delayed delivery by 5 days past my trip departure date so I had to return it unused.,Negative
+FB-0117,ORD-1374,OI-1374-405,2026-06-08,Marketplace Review,Laptop doesn't fit properly with the charger pouch inside; the ad carousel showed a 16 inch fitting smoothly.,Negative
+FB-0118,ORD-1376,OI-1376-407,2026-04-25,Post-Purchase Survey,Dimension photo helped me pick the right size on the first try. Very happy with the finish.,Positive
+FB-0119,ORD-1377,OI-1377-408,2026-04-19,Post-Purchase Survey,Dimension photo helped me pick the right size on the first try. Very happy with the finish.,Positive
+FB-0120,ORD-1386,OI-1386-418,2026-06-11,WhatsApp Support,"Didn't like the feel once it arrived, returning unused.",Neutral
+FB-0121,ORD-1390,,2026-08-20,Phone Call Log,"Saw the creator video packing a laptop, lunchbox and jacket into the Commuter 28L, but in real life it feels noticeably smaller and bulky once a tiffin box goes in.",Negative
+FB-0122,ORD-1391,OI-1391-424,2026-07-25,Freshdesk Ticket,"Saw the creator video packing a laptop, lunchbox and jacket into the Commuter 28L, but in real life it feels noticeably smaller and bulky once a tiffin box goes in.",Negative
+FB-0123,ORD-1395,OI-1395-428,2026-04-19,Freshdesk Ticket,"Saw the creator video packing a laptop, lunchbox and jacket into the Junior Scholar 16L, but in real life it feels noticeably smaller and bulky once a tiffin box goes in.",Negative
+FB-0124,ORD-1398,,2026-09-30,Phone Call Log,Ordered two colours to compare at home and keeping the other one.,Neutral
+FB-0125,ORD-1400,OI-1400-436,2026-06-24,WhatsApp Support,"Great build quality on the Commuter 28L, my 14-inch laptop fits comfortably and straps feel padded.",Positive
+FB-0126,ORD-1405,OI-1405-441,2026-08-12,WhatsApp Support,The Obsidian Black looks way more muted grey-brown in indoor light than the warm reel photos.,Negative
+FB-0127,ORD-1407,OI-1407-443,2026-05-27,WhatsApp Support,Capacity feels closer to 22-24L than 28L once the padded laptop section takes up space.,Negative
+FB-0128,ORD-1408,OI-1408-445,2026-08-24,Freshdesk Ticket,Received the wrong colour variant (Navy instead of Black) in the parcel.,Negative
+FB-0129,ORD-1410,OI-1410-447,2026-04-10,Freshdesk Ticket,Outer carton was crushed on arrival and the side bottle mesh has a small tear near the seam.,Negative
+FB-0130,ORD-1410,OI-1410-447,2026-04-12,WhatsApp Support,Following up on reverse pickup schedule for the return.,Neutral
+FB-0131,ORD-1418,OI-1418-455,2026-07-14,Freshdesk Ticket,Not what I needed right now.,Neutral
+FB-0132,ORD-1419,OI-1419-457,2026-06-27,Freshdesk Ticket,Laptop doesn't fit properly with the charger pouch inside; the ad carousel showed a 16 inch fitting smoothly.,Negative
+FB-0133,ORD-1420,OI-1420-458,2026-08-05,Marketplace Review,"Great build quality on the Commuter 28L, my 14-inch laptop fits comfortably and straps feel padded.",Positive
+FB-0134,,,2026-09-10,Freshdesk Ticket,"Customer called about 16-inch laptop not fitting in Commuter bag, forgot to log order ID.",Negative
+FB-0135,,,2026-04-01,Phone Call Log,Caller asked why Sage Green looks grey indoors vs Instagram reel.,Negative
+FB-0136,,,2026-05-08,WhatsApp Support,"Hi, can you share my GST invoice PDF for office claim?",Neutral
+FB-0137,,,2026-09-17,Phone Call Log,Complaint about bag size looking smaller than video; no order number provided.,Negative
+FB-0138,,,2026-05-09,WhatsApp Support,Want to exchange Dusty Rose for Black if pickup is free.,Neutral
+FB-0139,,,2026-07-25,Freshdesk Ticket,"Zipper felt stiff on arrival, customer wants replacement guidance.",Negative
+FB-0140,,,2026-08-15,Phone Call Log,Customer confused about rear laptop sleeve access on Commuter 28L.,Neutral
+FB-0141,,,2026-06-14,WhatsApp Support,Ok thanks.,Neutral
+FB-0142,,,2026-07-09,Freshdesk Ticket,"Bag seems fine, just changed my mind after ordering.",Neutral
+FB-0143,,,2026-09-05,Phone Call Log,Courier marked customer unreachable even though security gate was open.,Negative
+FB-0144,ORD-9901,,2026-08-26,Freshdesk Ticket,Laptop sleeve doesn't fit my 16 inch ThinkPad cleanly.,Negative
+FB-0145,ORD-9902,,2026-07-24,WhatsApp Support,Dusty Rose colour looks brownish in regular room light.,Negative
+FB-0146,ORD-9903,,2026-05-21,Marketplace Review,"Ordered for travel, space is tighter than expected.",Negative
+FB-0147,ORD-9904,,2026-05-23,Freshdesk Ticket,Received wrong item inside sealed bag.,Negative
+FB-0148,ORD-9905,,2026-09-22,WhatsApp Support,Return pickup hasn't arrived for 4 days.,Negative
+FB-0149,ORD-9906,,2026-06-21,Freshdesk Ticket,Great bag overall but slightly tight for large charger + laptop.,Neutral

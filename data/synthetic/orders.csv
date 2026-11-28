@@ -1,0 +1,421 @@
+order_id,order_date,customer_id,customer_type,channel,payment_type,order_status,campaign_id,creative_id,discount_code,attribution_method
+ORD-1001,2026-09-11,CUST-0058,Repeat,Website,COD,Delivered,CMP-META-STC-03,CRV-STUDIO-SPEC,,UTM / Campaign
+ORD-1002,2026-05-11,CUST-0358,Repeat,Website,COD,RTO,CMP-META-STC-03,CRV-STUDIO-SPEC,,UTM / Campaign
+ORD-1003,2026-04-12,CUST-0374,First-Time,Website,COD,Delivered,,,WELCOME10,Unattributed
+ORD-1004,2026-06-08,CUST-0360,First-Time,Corporate & Pop-up,Invoice,Delivered,,,,Unattributed
+ORD-1005,2026-09-11,CUST-0353,Repeat,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1006,2026-05-25,CUST-0336,First-Time,Website,Prepaid,Delivered,,,WELCOME10,Unattributed
+ORD-1007,2026-08-28,CUST-0205,Repeat,Website,Prepaid,Delivered,CMP-META-ADV-01,CRV-AGN-16IN,,UTM / Campaign
+ORD-1008,2026-08-16,CUST-0385,Repeat,Website,Prepaid,Delivered,CMP-META-ADV-01,CRV-AGN-16IN,,UTM / Campaign
+ORD-1009,2026-05-16,CUST-0260,First-Time,Myntra,Prepaid,Delivered,,,,Unattributed
+ORD-1010,2026-04-21,CUST-0044,First-Time,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1011,2026-05-13,CUST-0136,First-Time,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1012,2026-07-05,CUST-0225,First-Time,Myntra,Prepaid,Delivered,,,,Unattributed
+ORD-1013,2026-07-31,CUST-0414,Repeat,Website,COD,Delivered,,,,Unattributed
+ORD-1014,2026-07-09,CUST-0136,Repeat,Corporate & Pop-up,Prepaid,Delivered,,,,Unattributed
+ORD-1015,2026-05-10,CUST-0098,First-Time,Website,Prepaid,Delivered,CMP-LEGACY-99,CRV-UNKNOWN,,Unmatched Campaign ID
+ORD-1016,2026-04-18,CUST-0305,First-Time,Website,Prepaid,Delivered,CMP-WA-RET-01,CRV-WA-SCHOOL,,UTM / Campaign
+ORD-1017,2026-08-28,CUST-0290,First-Time,Website,Prepaid,Delivered,CMP-META-STC-03,CRV-STUDIO-SPEC,,UTM / Campaign
+ORD-1018,2026-04-19,CUST-0005,First-Time,Website,Prepaid,Delivered,,,WELCOME10,Unattributed
+ORD-1019,2026-07-04,CUST-0146,First-Time,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1020,2026-09-17,CUST-0054,First-Time,Corporate & Pop-up,Invoice,Delivered,,,CORP10,Unattributed
+ORD-1021,2026-06-27,CUST-0105,First-Time,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1022,2026-06-10,CUST-0023,First-Time,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1023,2026-04-11,CUST-0184,First-Time,Website,COD,Delivered,CMP-META-STC-03,CRV-STUDIO-SPEC,,UTM / Campaign
+ORD-1024,2026-05-16,CUST-0452,First-Time,Website,COD,Delivered,,,,Unattributed
+ORD-1025,2026-05-29,CUST-0115,First-Time,Website,COD,Delivered,CMP-GOOG-PMX-01,CRV-GOOG-TRV01,,UTM / Campaign
+ORD-1026,2026-04-08,CUST-0060,First-Time,Myntra,COD,Delivered,,,,Unattributed
+ORD-1027,2026-09-19,CUST-0101,Repeat,Website,COD,Delivered,,,,Unattributed
+ORD-1028,2026-07-13,CUST-0357,First-Time,Website,COD,Delivered,,,ANANYA15,Creator Discount Code
+ORD-1029,2026-08-27,CUST-0311,Repeat,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1030,2026-05-14,CUST-0338,First-Time,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1031,2026-04-07,CUST-0024,First-Time,Website,Prepaid,Delivered,,,WELCOME10,Unattributed
+ORD-1032,2026-06-02,CUST-0076,First-Time,Amazon,COD,Delivered,,,,Unattributed
+ORD-1033,2026-07-23,CUST-0314,First-Time,Myntra,Prepaid,Delivered,,,,Unattributed
+ORD-1034,2026-08-17,CUST-0042,First-Time,Website,COD,RTO,,,,Unattributed
+ORD-1035,2026-07-17,CUST-0200,First-Time,Myntra,Prepaid,Delivered,,,,Unattributed
+ORD-1036,2026-07-17,CUST-0276,First-Time,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1037,2026-07-13,CUST-0371,Repeat,Website,Prepaid,Delivered,CMP-META-COL-02,CRV-ANANYA-SUNSET,ANANYA15,UTM / Campaign
+ORD-1038,2026-06-11,CUST-0386,First-Time,Corporate & Pop-up,Invoice,Delivered,,,,Unattributed
+ORD-1039,2026-09-14,CUST-0036,First-Time,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1040,2026-06-19,CUST-0056,First-Time,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1041,2026-08-30,CUST-0354,First-Time,Myntra,COD,Delivered,,,,Unattributed
+ORD-1042,2026-04-11,CUST-0178,First-Time,Website,Prepaid,Delivered,CMP-META-COL-02,CRV-ANANYA-SUNSET,ANANYA15,UTM / Campaign
+ORD-1043,2026-07-27,CUST-0363,First-Time,Website,COD,Delivered,,,KABIR15,Creator Discount Code
+ORD-1044,2026-06-08,CUST-0166,First-Time,Myntra,Prepaid,Delivered,,,,Unattributed
+ORD-1045,2026-07-07,CUST-0173,First-Time,Website,Prepaid,Delivered,CMP-META-ADV-01,CRV-RIYA-UGC01,,UTM / Campaign
+ORD-1046,2026-05-27,CUST-0208,Repeat,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1047,2026-06-24,CUST-0181,First-Time,Amazon,COD,RTO,CMP-AMZ-SP-01,CRV-AMZ-DIM01,,UTM / Campaign
+ORD-1048,2026-09-24,CUST-0095,Repeat,Website,Prepaid,Delivered,CMP-META-COL-02,CRV-ANANYA-SUNSET,,UTM / Campaign
+ORD-1049,2026-08-20,CUST-0150,Repeat,Amazon,COD,Delivered,,,,Unattributed
+ORD-1050,2026-05-18,CUST-0027,First-Time,Website,Prepaid,Delivered,CMP-META-ADV-01,CRV-RIYA-UGC01,,UTM / Campaign
+ORD-1051,2026-04-22,CUST-0128,First-Time,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1052,2026-07-19,CUST-0157,Repeat,Amazon,COD,RTO,,,,Unattributed
+ORD-1053,2026-09-17,CUST-0042,Repeat,Website,COD,Delivered,CMP-META-ADV-01,CRV-RIYA-UGC01,,UTM / Campaign
+ORD-1054,2026-09-23,CUST-0120,First-Time,Corporate & Pop-up,Prepaid,Delivered,,,,Unattributed
+ORD-1055,2026-05-09,CUST-0137,First-Time,Myntra,COD,Delivered,,,,Unattributed
+ORD-1056,2026-07-13,CUST-0140,First-Time,Website,Prepaid,Delivered,CMP-META-ADV-01,CRV-RIYA-UGC01,RIYA15,UTM / Campaign
+ORD-1057,2026-08-26,CUST-0301,First-Time,Corporate & Pop-up,Prepaid,Delivered,,,,Unattributed
+ORD-1058,2026-07-23,CUST-0143,First-Time,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1059,2026-06-24,CUST-0211,First-Time,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1060,2026-06-22,CUST-0060,Repeat,Corporate & Pop-up,Invoice,Delivered,,,,Unattributed
+ORD-1061,2026-08-06,CUST-0321,Repeat,Website,COD,Delivered,CMP-META-ADV-01,CRV-RIYA-UGC01,RIYA15,UTM / Campaign
+ORD-1062,2026-08-09,CUST-0362,First-Time,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1063,2026-04-18,CUST-0142,First-Time,Amazon,Prepaid,Delivered,CMP-AMZ-SP-01,CRV-AMZ-DIM01,,UTM / Campaign
+ORD-1064,2026-05-19,CUST-0358,Repeat,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1065,2026-09-14,CUST-0078,Repeat,Website,COD,Delivered,,,KABIR15,Creator Discount Code
+ORD-1066,2026-05-10,CUST-0039,First-Time,Website,Prepaid,Delivered,CMP-META-STC-03,CRV-STUDIO-SPEC,,UTM / Campaign
+ORD-1067,2026-06-21,CUST-0321,Repeat,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1068,2026-05-29,CUST-0383,First-Time,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1069,2026-09-22,CUST-0124,First-Time,Website,Prepaid,Delivered,CMP-META-COL-02,CRV-ANANYA-SUNSET,ANANYA15,UTM / Campaign
+ORD-1070,2026-05-11,CUST-0038,First-Time,Website,COD,Delivered,CMP-DELETED-04,CRV-UNKNOWN,,Unmatched Campaign ID
+ORD-1071,2026-08-26,CUST-0152,First-Time,Corporate & Pop-up,Invoice,Delivered,,,,Unattributed
+ORD-1072,2026-04-13,CUST-0311,First-Time,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1073,2026-05-19,CUST-0318,First-Time,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1074,2026-05-04,CUST-0047,First-Time,Myntra,Prepaid,Delivered,,,,Unattributed
+ORD-1075,2026-08-07,CUST-0140,Repeat,Myntra,COD,Delivered,,,,Unattributed
+ORD-1076,2026-09-21,CUST-0371,Repeat,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1077,2026-05-02,CUST-0233,First-Time,Website,Prepaid,Delivered,CMP-META-ADV-01,CRV-AGN-16IN,,UTM / Campaign
+ORD-1078,2026-08-22,CUST-0168,First-Time,Myntra,COD,RTO,,,,Unattributed
+ORD-1079,2026-04-30,CUST-0072,First-Time,Website,COD,Delivered,,,WELCOME10,Unattributed
+ORD-1080,2026-08-17,CUST-0215,First-Time,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1081,2026-06-11,CUST-0017,First-Time,Amazon,COD,Delivered,,,,Unattributed
+ORD-1082,2026-09-13,CUST-0184,Repeat,Website,COD,Delivered,,,,Unattributed
+ORD-1083,2026-08-23,CUST-0106,Repeat,Website,Prepaid,Delivered,CMP-META-ADV-01,CRV-RIYA-UGC01,,UTM / Campaign
+ORD-1084,2026-04-14,CUST-0065,First-Time,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1085,2026-04-12,CUST-0373,First-Time,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1086,2026-07-12,CUST-0219,Repeat,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1087,2026-08-28,CUST-0281,Repeat,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1088,2026-04-30,CUST-0437,First-Time,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1089,2026-07-26,CUST-0205,Repeat,Website,COD,Delivered,,,KABIR15,Creator Discount Code
+ORD-1090,2026-07-15,CUST-0182,Repeat,Myntra,Prepaid,Delivered,,,,Unattributed
+ORD-1091,2026-04-27,CUST-0296,First-Time,Website,COD,Delivered,,,RIYA15,Creator Discount Code
+ORD-1092,2026-09-25,CUST-0137,Repeat,Website,COD,Delivered,,,,Unattributed
+ORD-1093,2026-08-24,CUST-0306,Repeat,Website,COD,Delivered,CMP-META-COL-02,CRV-ANANYA-SUNSET,,UTM / Campaign
+ORD-1094,2026-08-10,CUST-0059,First-Time,Website,COD,Delivered,,,,Unattributed
+ORD-1095,2026-05-25,CUST-0393,First-Time,Website,COD,RTO,CMP-META-ADV-01,CRV-RIYA-UGC01,,UTM / Campaign
+ORD-1096,2026-09-19,CUST-0413,First-Time,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1097,2026-04-30,CUST-0208,First-Time,Website,COD,Delivered,,,,Unattributed
+ORD-1098,2026-06-29,CUST-0373,Repeat,Corporate & Pop-up,Invoice,Delivered,,,CORP10,Unattributed
+ORD-1099,2026-09-15,CUST-0039,Repeat,Website,Prepaid,Delivered,,,KABIR15,Creator Discount Code
+ORD-1100,2026-09-07,CUST-0166,Repeat,Myntra,Prepaid,Delivered,,,,Unattributed
+ORD-1101,2026-04-19,CUST-0159,First-Time,Website,COD,Delivered,CMP-META-ADV-01,CRV-AGN-16IN,,UTM / Campaign
+ORD-1102,2026-09-13,CUST-0089,First-Time,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1103,2026-09-21,CUST-0307,First-Time,Website,Prepaid,Delivered,CMP-META-ADV-01,CRV-AGN-16IN,,UTM / Campaign
+ORD-1104,2026-09-02,CUST-0448,First-Time,Website,COD,Delivered,,,,Unattributed
+ORD-1105,2026-06-24,CUST-0417,First-Time,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1106,2026-05-25,CUST-0175,First-Time,Corporate & Pop-up,Invoice,Delivered,,,CORP10,Unattributed
+ORD-1107,2026-08-17,CUST-0428,First-Time,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1108,2026-05-17,CUST-0426,First-Time,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1109,2026-07-23,CUST-0313,First-Time,Website,Prepaid,Delivered,,,KABIR15,Creator Discount Code
+ORD-1110,2026-09-21,CUST-0293,Repeat,Corporate & Pop-up,Invoice,Delivered,,,,Unattributed
+ORD-1111,2026-05-06,CUST-0447,First-Time,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1112,2026-06-09,CUST-0231,First-Time,Myntra,COD,Delivered,,,,Unattributed
+ORD-1113,2026-07-05,CUST-0121,First-Time,Website,COD,RTO,CMP-META-ADV-01,CRV-AGN-16IN,,UTM / Campaign
+ORD-1114,2026-06-13,CUST-0425,Repeat,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1115,2026-07-18,CUST-0057,Repeat,Amazon,COD,Delivered,CMP-AMZ-SP-01,CRV-AMZ-DIM01,,UTM / Campaign
+ORD-1116,2026-07-16,CUST-0096,Repeat,Amazon,COD,RTO,,,,Unattributed
+ORD-1117,2026-08-08,CUST-0284,First-Time,Website,Prepaid,Delivered,CMP-META-ADV-01,CRV-AGN-16IN,,UTM / Campaign
+ORD-1118,2026-04-17,CUST-0367,First-Time,Amazon,Prepaid,Delivered,CMP-AMZ-SP-01,CRV-AMZ-DIM01,,UTM / Campaign
+ORD-1119,2026-04-13,CUST-0444,First-Time,Amazon,COD,Delivered,,,,Unattributed
+ORD-1120,2026-05-18,CUST-0255,Repeat,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1121,2026-05-17,CUST-0280,First-Time,Website,COD,Delivered,CMP-META-ADV-01,CRV-AGN-16IN,,UTM / Campaign
+ORD-1122,2026-06-30,CUST-0315,First-Time,Corporate & Pop-up,Invoice,Delivered,,,,Unattributed
+ORD-1123,2026-09-21,CUST-0082,Repeat,Corporate & Pop-up,Invoice,Delivered,,,,Unattributed
+ORD-1124,2026-07-02,CUST-0197,First-Time,Corporate & Pop-up,Invoice,Delivered,,,CORP10,Unattributed
+ORD-1125,2026-08-14,CUST-0188,First-Time,Website,Prepaid,Delivered,CMP-META-ADV-01,CRV-RIYA-UGC01,,UTM / Campaign
+ORD-1126,2026-06-21,CUST-0342,First-Time,Website,COD,Delivered,CMP-DELETED-04,CRV-UNKNOWN,,Unmatched Campaign ID
+ORD-1127,2026-05-02,CUST-0103,First-Time,Amazon,COD,Delivered,,,,Unattributed
+ORD-1128,2026-07-11,CUST-0368,First-Time,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1129,2026-07-25,CUST-0239,First-Time,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1130,2026-07-20,CUST-0258,First-Time,Myntra,COD,RTO,,,,Unattributed
+ORD-1131,2026-05-28,CUST-0178,Repeat,Corporate & Pop-up,Invoice,Delivered,,,,Unattributed
+ORD-1132,2026-09-05,CUST-0274,First-Time,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1133,2026-04-11,CUST-0423,First-Time,Myntra,COD,Delivered,,,,Unattributed
+ORD-1134,2026-04-08,CUST-0255,First-Time,Myntra,Prepaid,Delivered,,,,Unattributed
+ORD-1135,2026-07-26,CUST-0038,Repeat,Amazon,COD,Delivered,,,,Unattributed
+ORD-1136,2026-06-28,CUST-0205,First-Time,Website,Prepaid,Delivered,CMP-DELETED-04,CRV-UNKNOWN,,Unmatched Campaign ID
+ORD-1137,2026-05-19,CUST-0391,Repeat,Website,Prepaid,Delivered,,,ANANYA15,Creator Discount Code
+ORD-1138,2026-07-03,CUST-0024,Repeat,Website,Prepaid,Delivered,CMP-META-COL-02,CRV-ANANYA-SUNSET,ANANYA15,UTM / Campaign
+ORD-1139,2026-09-04,CUST-0061,Repeat,Website,COD,Delivered,CMP-WA-RET-01,CRV-WA-SCHOOL,,UTM / Campaign
+ORD-1140,2026-07-31,CUST-0266,First-Time,Website,Prepaid,Delivered,,,ANANYA15,Creator Discount Code
+ORD-1141,2026-08-30,CUST-0173,Repeat,Website,Prepaid,Delivered,,,KABIR15,Creator Discount Code
+ORD-1142,2026-08-28,CUST-0158,Repeat,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1143,2026-08-27,CUST-0296,Repeat,Website,COD,Delivered,,,KABIR15,Creator Discount Code
+ORD-1144,2026-04-05,CUST-0226,First-Time,Website,COD,Delivered,,,,Unattributed
+ORD-1145,2026-06-27,CUST-0280,Repeat,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1146,2026-05-28,CUST-0153,First-Time,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1147,2026-06-10,CUST-0148,First-Time,Website,Prepaid,Delivered,CMP-WA-RET-01,CRV-WA-SCHOOL,,UTM / Campaign
+ORD-1148,2026-09-30,CUST-0041,First-Time,Website,Prepaid,Delivered,CMP-META-ADV-01,CRV-AGN-16IN,,UTM / Campaign
+ORD-1149,2026-06-01,CUST-0125,First-Time,Website,Prepaid,Delivered,CMP-META-ADV-01,CRV-RIYA-UGC01,RIYA15,UTM / Campaign
+ORD-1150,2026-08-25,CUST-0119,First-Time,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1151,2026-07-11,CUST-0404,First-Time,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1152,2026-04-04,CUST-0378,First-Time,Website,COD,Delivered,,,,Unattributed
+ORD-1153,2026-04-25,CUST-0095,First-Time,Corporate & Pop-up,Invoice,Cancelled,,,,Unattributed
+ORD-1154,2026-06-08,CUST-0169,First-Time,Website,Prepaid,Delivered,CMP-META-COL-02,CRV-ANANYA-SUNSET,,UTM / Campaign
+ORD-1155,2026-07-26,CUST-0383,Repeat,Corporate & Pop-up,Invoice,Delivered,,,,Unattributed
+ORD-1156,2026-06-03,CUST-0349,First-Time,Amazon,Prepaid,Delivered,CMP-AMZ-SP-01,CRV-AMZ-DIM01,,UTM / Campaign
+ORD-1157,2026-08-09,CUST-0229,Repeat,Myntra,Prepaid,Delivered,,,,Unattributed
+ORD-1158,2026-04-06,CUST-0203,First-Time,Website,COD,Delivered,CMP-META-ADV-01,CRV-RIYA-UGC01,RIYA15,UTM / Campaign
+ORD-1159,2026-05-01,CUST-0092,First-Time,Corporate & Pop-up,Invoice,Delivered,,,CORP10,Unattributed
+ORD-1160,2026-09-05,CUST-0393,Repeat,Corporate & Pop-up,Prepaid,Delivered,,,CORP10,Unattributed
+ORD-1161,2026-04-13,CUST-0126,First-Time,Amazon,Prepaid,Delivered,CMP-AMZ-SP-01,CRV-AMZ-DIM01,,UTM / Campaign
+ORD-1162,2026-07-15,CUST-0154,First-Time,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1163,2026-09-29,CUST-0074,First-Time,Myntra,Prepaid,Delivered,,,,Unattributed
+ORD-1164,2026-04-19,CUST-0097,First-Time,Myntra,Prepaid,Delivered,,,,Unattributed
+ORD-1165,2026-04-04,CUST-0109,First-Time,Corporate & Pop-up,Prepaid,Delivered,,,CORP10,Unattributed
+ORD-1166,2026-07-11,CUST-0123,First-Time,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1167,2026-08-06,CUST-0239,Repeat,Website,Prepaid,Delivered,,,ANANYA15,Creator Discount Code
+ORD-1168,2026-05-08,CUST-0009,Repeat,Website,Prepaid,Delivered,CMP-DELETED-04,CRV-UNKNOWN,,Unmatched Campaign ID
+ORD-1169,2026-08-19,CUST-0336,Repeat,Corporate & Pop-up,Invoice,Delivered,,,,Unattributed
+ORD-1170,2026-06-30,CUST-0087,First-Time,Website,Prepaid,Delivered,CMP-GOOG-PMX-01,CRV-GOOG-TRV01,,UTM / Campaign
+ORD-1171,2026-07-15,CUST-0071,First-Time,Myntra,COD,In Transit,,,,Unattributed
+ORD-1172,2026-09-06,CUST-0327,Repeat,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1173,2026-08-16,CUST-0147,Repeat,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1174,2026-04-21,CUST-0335,First-Time,Corporate & Pop-up,Invoice,Delivered,,,CORP10,Unattributed
+ORD-1175,2026-09-25,CUST-0455,First-Time,Amazon,COD,Delivered,,,,Unattributed
+ORD-1176,2026-06-20,CUST-0009,Repeat,Corporate & Pop-up,Invoice,Delivered,,,,Unattributed
+ORD-1177,2026-08-24,CUST-0428,Repeat,Myntra,Prepaid,Delivered,,,,Unattributed
+ORD-1178,2026-04-21,CUST-0257,First-Time,Amazon,Prepaid,Delivered,CMP-AMZ-SP-01,CRV-AMZ-DIM01,,UTM / Campaign
+ORD-1179,2026-08-31,CUST-0204,First-Time,Corporate & Pop-up,Invoice,Delivered,,,,Unattributed
+ORD-1180,2026-07-20,CUST-0096,Repeat,Amazon,Prepaid,Delivered,CMP-AMZ-SP-01,CRV-AMZ-DIM01,,UTM / Campaign
+ORD-1181,2026-09-10,CUST-0079,First-Time,Amazon,Prepaid,Cancelled,CMP-AMZ-SP-01,CRV-AMZ-DIM01,,UTM / Campaign
+ORD-1182,2026-07-02,CUST-0390,First-Time,Website,COD,Delivered,CMP-META-ADV-01,CRV-AGN-16IN,,UTM / Campaign
+ORD-1183,2026-04-04,CUST-0150,First-Time,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1184,2026-06-08,CUST-0155,First-Time,Website,COD,Delivered,CMP-META-ADV-01,CRV-AGN-16IN,,UTM / Campaign
+ORD-1185,2026-09-05,CUST-0101,First-Time,Website,COD,Delivered,CMP-META-ADV-01,CRV-AGN-16IN,,UTM / Campaign
+ORD-1186,2026-09-14,CUST-0305,Repeat,Website,COD,Delivered,,,,Unattributed
+ORD-1187,2026-08-26,CUST-0401,First-Time,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1188,2026-08-19,CUST-0014,First-Time,Corporate & Pop-up,Invoice,Delivered,,,,Unattributed
+ORD-1189,2026-09-25,CUST-0215,Repeat,Website,Prepaid,Delivered,CMP-GOOG-PMX-01,CRV-GOOG-TRV01,,UTM / Campaign
+ORD-1190,2026-06-30,CUST-0086,Repeat,Amazon,COD,Delivered,,,,Unattributed
+ORD-1191,2026-04-03,CUST-0051,First-Time,Website,Prepaid,Delivered,,,KABIR15,Creator Discount Code
+ORD-1192,2026-09-24,CUST-0257,Repeat,Website,Prepaid,Delivered,,,ANANYA15,Creator Discount Code
+ORD-1193,2026-05-23,CUST-0267,Repeat,Website,Prepaid,Delivered,,,KABIR15,Creator Discount Code
+ORD-1194,2026-05-18,CUST-0096,Repeat,Amazon,Prepaid,Delivered,CMP-AMZ-SP-01,CRV-AMZ-DIM01,,UTM / Campaign
+ORD-1195,2026-09-28,CUST-0110,First-Time,Website,Prepaid,Delivered,,,WELCOME10,Unattributed
+ORD-1196,2026-06-07,CUST-0344,Repeat,Myntra,Prepaid,Delivered,,,,Unattributed
+ORD-1197,2026-07-27,CUST-0317,First-Time,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1198,2026-05-06,CUST-0096,First-Time,Website,Prepaid,Cancelled,CMP-META-ADV-01,CRV-AGN-16IN,,UTM / Campaign
+ORD-1199,2026-08-22,CUST-0259,Repeat,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1200,2026-06-08,CUST-0397,First-Time,Website,Prepaid,Delivered,CMP-LEGACY-99,CRV-UNKNOWN,,Unmatched Campaign ID
+ORD-1201,2026-09-15,CUST-0385,Repeat,Website,Prepaid,Delivered,CMP-META-ADV-01,CRV-RIYA-UGC01,,UTM / Campaign
+ORD-1202,2026-08-29,CUST-0353,First-Time,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1203,2026-09-21,CUST-0418,First-Time,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1204,2026-09-30,CUST-0165,First-Time,Myntra,Prepaid,Delivered,,,,Unattributed
+ORD-1205,2026-07-26,CUST-0250,First-Time,Website,COD,Delivered,,,,Unattributed
+ORD-1206,2026-04-13,CUST-0024,Repeat,Website,Prepaid,Delivered,,,RIYA15,Creator Discount Code
+ORD-1207,2026-09-24,CUST-0068,Repeat,Myntra,Prepaid,Delivered,,,,Unattributed
+ORD-1208,2026-04-14,CUST-0203,Repeat,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1209,2026-07-18,CUST-0356,Repeat,Website,COD,RTO,CMP-META-STC-03,CRV-STUDIO-SPEC,,UTM / Campaign
+ORD-1210,2026-05-05,CUST-0329,First-Time,Corporate & Pop-up,Invoice,Cancelled,,,,Unattributed
+ORD-1211,2026-06-29,CUST-0370,Repeat,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1212,2026-06-17,CUST-0106,Repeat,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1213,2026-04-19,CUST-0271,First-Time,Myntra,COD,Delivered,,,,Unattributed
+ORD-1214,2026-05-15,CUST-0391,First-Time,Website,Prepaid,Delivered,CMP-META-COL-02,CRV-ANANYA-SUNSET,ANANYA15,UTM / Campaign
+ORD-1215,2026-08-07,CUST-0393,Repeat,Website,Prepaid,Delivered,CMP-META-COL-02,CRV-ANANYA-SUNSET,,UTM / Campaign
+ORD-1216,2026-06-23,CUST-0201,First-Time,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1217,2026-06-01,CUST-0030,First-Time,Website,Prepaid,Delivered,CMP-META-COL-02,CRV-ANANYA-SUNSET,ANANYA15,UTM / Campaign
+ORD-1218,2026-06-08,CUST-0376,First-Time,Myntra,Prepaid,Delivered,,,,Unattributed
+ORD-1219,2026-04-30,CUST-0117,First-Time,Amazon,COD,RTO,,,,Unattributed
+ORD-1220,2026-05-09,CUST-0092,Repeat,Corporate & Pop-up,Prepaid,Delivered,,,,Unattributed
+ORD-1221,2026-06-21,CUST-0139,First-Time,Myntra,Prepaid,Delivered,,,,Unattributed
+ORD-1222,2026-06-17,CUST-0379,First-Time,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1223,2026-06-02,CUST-0078,First-Time,Website,Prepaid,Delivered,CMP-META-ADV-01,CRV-AGN-16IN,,UTM / Campaign
+ORD-1224,2026-08-12,CUST-0212,Repeat,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1225,2026-04-20,CUST-0304,First-Time,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1226,2026-09-27,CUST-0426,Repeat,Amazon,Prepaid,Delivered,CMP-AMZ-SP-01,CRV-AMZ-DIM01,,UTM / Campaign
+ORD-1227,2026-05-10,CUST-0055,First-Time,Website,Prepaid,Delivered,CMP-META-COL-02,CRV-ANANYA-SUNSET,,UTM / Campaign
+ORD-1228,2026-09-26,CUST-0309,First-Time,Website,Prepaid,Delivered,CMP-META-ADV-01,CRV-RIYA-UGC01,RIYA15,UTM / Campaign
+ORD-1229,2026-05-04,CUST-0102,First-Time,Myntra,Prepaid,Delivered,,,,Unattributed
+ORD-1230,2026-05-14,CUST-0294,First-Time,Website,Prepaid,Delivered,,,ANANYA15,Creator Discount Code
+ORD-1231,2026-05-22,CUST-0330,First-Time,Myntra,Prepaid,Delivered,,,,Unattributed
+ORD-1232,2026-07-01,CUST-0246,First-Time,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1233,2026-08-26,CUST-0434,First-Time,Corporate & Pop-up,Invoice,Delivered,,,,Unattributed
+ORD-1234,2026-09-26,CUST-0184,Repeat,Myntra,COD,Delivered,,,,Unattributed
+ORD-1235,2026-05-16,CUST-0411,First-Time,Myntra,Prepaid,Delivered,,,,Unattributed
+ORD-1236,2026-07-03,CUST-0038,Repeat,Website,Prepaid,Delivered,CMP-META-ADV-01,CRV-RIYA-UGC01,RIYA15,UTM / Campaign
+ORD-1237,2026-09-14,CUST-0163,First-Time,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1238,2026-04-09,CUST-0094,First-Time,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1239,2026-06-28,CUST-0164,First-Time,Website,Prepaid,Delivered,CMP-META-STC-03,CRV-STUDIO-SPEC,,UTM / Campaign
+ORD-1240,2026-04-18,CUST-0180,First-Time,Website,COD,Delivered,CMP-META-ADV-01,CRV-AGN-16IN,,UTM / Campaign
+ORD-1241,2026-04-26,CUST-0425,First-Time,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1242,2026-04-14,CUST-0052,First-Time,Website,Prepaid,Delivered,CMP-META-COL-02,CRV-ANANYA-SUNSET,,UTM / Campaign
+ORD-1243,2026-05-14,CUST-0327,First-Time,Website,COD,Delivered,,,,Unattributed
+ORD-1244,2026-07-07,CUST-0190,Repeat,Website,COD,Delivered,,,ANANYA15,Creator Discount Code
+ORD-1245,2026-09-23,CUST-0444,Repeat,Corporate & Pop-up,Invoice,Delivered,,,CORP10,Unattributed
+ORD-1246,2026-08-11,CUST-0410,Repeat,Amazon,Prepaid,Delivered,CMP-AMZ-SP-01,CRV-AMZ-DIM01,,UTM / Campaign
+ORD-1247,2026-05-25,CUST-0414,First-Time,Website,COD,Delivered,CMP-META-STC-03,CRV-STUDIO-SPEC,,UTM / Campaign
+ORD-1248,2026-04-18,CUST-0045,First-Time,Website,Prepaid,Delivered,CMP-META-ADV-01,CRV-AGN-16IN,,UTM / Campaign
+ORD-1249,2026-07-17,CUST-0058,First-Time,Website,COD,Delivered,CMP-LEGACY-99,CRV-UNKNOWN,,Unmatched Campaign ID
+ORD-1250,2026-07-15,CUST-0136,Repeat,Website,Prepaid,Delivered,,,WELCOME10,Unattributed
+ORD-1251,2026-04-13,CUST-0382,First-Time,Website,COD,Delivered,CMP-META-ADV-01,CRV-AGN-16IN,,UTM / Campaign
+ORD-1252,2026-05-29,CUST-0069,First-Time,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1253,2026-07-14,CUST-0380,First-Time,Website,Prepaid,Delivered,CMP-META-ADV-01,CRV-RIYA-UGC01,,UTM / Campaign
+ORD-1254,2026-08-24,CUST-0015,First-Time,Website,Prepaid,Delivered,CMP-META-ADV-01,CRV-RIYA-UGC01,RIYA15,UTM / Campaign
+ORD-1255,2026-07-11,CUST-0326,First-Time,Corporate & Pop-up,Invoice,Delivered,,,CORP10,Unattributed
+ORD-1256,2026-06-28,CUST-0084,Repeat,Myntra,COD,Delivered,,,,Unattributed
+ORD-1257,2026-06-08,CUST-0334,First-Time,Website,COD,RTO,,,,Unattributed
+ORD-1258,2026-05-28,CUST-0130,First-Time,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1259,2026-07-27,CUST-0130,Repeat,Website,COD,Delivered,,,KABIR15,Creator Discount Code
+ORD-1260,2026-09-13,CUST-0305,Repeat,Amazon,Prepaid,Delivered,CMP-AMZ-SP-01,CRV-AMZ-DIM01,,UTM / Campaign
+ORD-1261,2026-06-06,CUST-0336,Repeat,Amazon,Prepaid,Delivered,CMP-AMZ-SP-01,CRV-AMZ-DIM01,,UTM / Campaign
+ORD-1262,2026-09-01,CUST-0207,First-Time,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1263,2026-07-09,CUST-0378,Repeat,Website,Prepaid,Delivered,CMP-LEGACY-99,CRV-UNKNOWN,,Unmatched Campaign ID
+ORD-1264,2026-09-19,CUST-0184,Repeat,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1265,2026-09-22,CUST-0172,First-Time,Amazon,COD,Delivered,CMP-AMZ-SP-01,CRV-AMZ-DIM01,,UTM / Campaign
+ORD-1266,2026-07-28,CUST-0436,First-Time,Website,COD,Delivered,,,,Unattributed
+ORD-1267,2026-07-15,CUST-0028,First-Time,Myntra,COD,Delivered,,,,Unattributed
+ORD-1268,2026-08-03,CUST-0171,First-Time,Amazon,COD,RTO,,,,Unattributed
+ORD-1269,2026-05-11,CUST-0251,First-Time,Amazon,Prepaid,Delivered,CMP-AMZ-SP-01,CRV-AMZ-DIM01,,UTM / Campaign
+ORD-1270,2026-04-02,CUST-0020,First-Time,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1271,2026-08-12,CUST-0306,First-Time,Website,Prepaid,Delivered,,,WELCOME10,Unattributed
+ORD-1272,2026-08-15,CUST-0320,Repeat,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1273,2026-07-31,CUST-0360,Repeat,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1274,2026-09-06,CUST-0061,Repeat,Website,Prepaid,Delivered,,,KABIR15,Creator Discount Code
+ORD-1275,2026-06-15,CUST-0083,Repeat,Website,Prepaid,Delivered,CMP-WA-RET-01,CRV-WA-SCHOOL,,UTM / Campaign
+ORD-1276,2026-04-26,CUST-0132,First-Time,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1277,2026-06-14,CUST-0185,First-Time,Myntra,Prepaid,Delivered,,,,Unattributed
+ORD-1278,2026-07-26,CUST-0140,Repeat,Myntra,Prepaid,Delivered,,,,Unattributed
+ORD-1279,2026-07-07,CUST-0399,First-Time,Website,COD,Delivered,,,,Unattributed
+ORD-1280,2026-04-04,CUST-0361,First-Time,Myntra,Prepaid,Delivered,,,,Unattributed
+ORD-1281,2026-08-11,CUST-0268,Repeat,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1282,2026-05-09,CUST-0430,First-Time,Myntra,Prepaid,Delivered,,,,Unattributed
+ORD-1283,2026-04-20,CUST-0385,First-Time,Website,COD,Delivered,,,WELCOME10,Unattributed
+ORD-1284,2026-07-24,CUST-0046,First-Time,Myntra,Prepaid,Delivered,,,,Unattributed
+ORD-1285,2026-05-28,CUST-0433,First-Time,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1286,2026-06-27,CUST-0182,First-Time,Myntra,Prepaid,Delivered,,,,Unattributed
+ORD-1287,2026-07-10,CUST-0111,First-Time,Website,Prepaid,Delivered,,,WELCOME10,Unattributed
+ORD-1288,2026-07-25,CUST-0235,First-Time,Amazon,Prepaid,Delivered,CMP-AMZ-SP-01,CRV-AMZ-DIM01,,UTM / Campaign
+ORD-1289,2026-06-22,CUST-0259,First-Time,Myntra,Prepaid,Delivered,,,,Unattributed
+ORD-1290,2026-06-15,CUST-0232,First-Time,Myntra,COD,Delivered,,,,Unattributed
+ORD-1291,2026-08-20,CUST-0324,First-Time,Website,COD,Delivered,,,,Unattributed
+ORD-1292,2026-09-11,CUST-0166,Repeat,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1293,2026-08-15,CUST-0147,First-Time,Myntra,Prepaid,Cancelled,,,,Unattributed
+ORD-1294,2026-04-14,CUST-0344,First-Time,Website,COD,Delivered,,,,Unattributed
+ORD-1295,2026-07-07,CUST-0199,First-Time,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1296,2026-07-23,CUST-0425,Repeat,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1297,2026-07-24,CUST-0091,Repeat,Corporate & Pop-up,Invoice,Delivered,,,,Unattributed
+ORD-1298,2026-05-04,CUST-0083,First-Time,Amazon,COD,Delivered,CMP-AMZ-SP-01,CRV-AMZ-DIM01,,UTM / Campaign
+ORD-1299,2026-06-17,CUST-0252,First-Time,Amazon,Prepaid,Delivered,CMP-AMZ-SP-01,CRV-AMZ-DIM01,,UTM / Campaign
+ORD-1300,2026-08-08,CUST-0082,First-Time,Website,Prepaid,Delivered,CMP-META-ADV-01,CRV-RIYA-UGC01,RIYA15,UTM / Campaign
+ORD-1301,2026-08-22,CUST-0422,First-Time,Amazon,Prepaid,Delivered,CMP-AMZ-SP-01,CRV-AMZ-DIM01,,UTM / Campaign
+ORD-1302,2026-06-02,CUST-0021,First-Time,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1303,2026-08-11,CUST-0421,First-Time,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1304,2026-04-22,CUST-0050,First-Time,Website,Prepaid,Delivered,,,RIYA15,Creator Discount Code
+ORD-1305,2026-04-27,CUST-0106,First-Time,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1306,2026-07-14,CUST-0199,Repeat,Website,Prepaid,Delivered,CMP-META-ADV-01,CRV-AGN-16IN,,UTM / Campaign
+ORD-1307,2026-04-19,CUST-0184,Repeat,Corporate & Pop-up,Invoice,Delivered,,,,Unattributed
+ORD-1308,2026-09-17,CUST-0016,First-Time,Website,Prepaid,Delivered,CMP-META-ADV-01,CRV-AGN-16IN,,UTM / Campaign
+ORD-1309,2026-04-22,CUST-0157,First-Time,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1310,2026-08-19,CUST-0237,First-Time,Amazon,COD,Delivered,,,,Unattributed
+ORD-1311,2026-09-19,CUST-0336,Repeat,Website,COD,Delivered,CMP-META-ADV-01,CRV-RIYA-UGC01,,UTM / Campaign
+ORD-1312,2026-07-19,CUST-0087,Repeat,Website,COD,Delivered,CMP-META-STC-03,CRV-STUDIO-SPEC,,UTM / Campaign
+ORD-1313,2026-07-01,CUST-0397,Repeat,Website,Prepaid,Delivered,CMP-META-COL-02,CRV-ANANYA-SUNSET,,UTM / Campaign
+ORD-1314,2026-04-10,CUST-0283,First-Time,Website,Prepaid,Delivered,,,KABIR15,Creator Discount Code
+ORD-1315,2026-06-14,CUST-0069,Repeat,Website,Prepaid,Delivered,CMP-META-COL-02,CRV-ANANYA-SUNSET,,UTM / Campaign
+ORD-1316,2026-08-23,CUST-0338,Repeat,Myntra,COD,Delivered,,,,Unattributed
+ORD-1317,2026-05-28,CUST-0265,First-Time,Website,Prepaid,Delivered,CMP-GOOG-PMX-01,CRV-GOOG-TRV01,,UTM / Campaign
+ORD-1318,2026-04-15,CUST-0086,First-Time,Website,COD,In Transit,,,,Unattributed
+ORD-1319,2026-06-12,CUST-0044,Repeat,Website,Prepaid,Delivered,,,ANANYA15,Creator Discount Code
+ORD-1320,2026-05-17,CUST-0320,First-Time,Amazon,COD,Delivered,,,,Unattributed
+ORD-1321,2026-04-28,CUST-0009,First-Time,Website,Prepaid,Delivered,,,ANANYA15,Creator Discount Code
+ORD-1322,2026-08-15,CUST-0258,Repeat,Amazon,COD,Delivered,,,,Unattributed
+ORD-1323,2026-07-20,CUST-0268,First-Time,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1324,2026-09-26,CUST-0295,Repeat,Website,COD,Delivered,,,RIYA15,Creator Discount Code
+ORD-1325,2026-08-12,CUST-0061,First-Time,Website,Prepaid,Delivered,CMP-GOOG-PMX-01,CRV-GOOG-TRV01,,UTM / Campaign
+ORD-1326,2026-08-16,CUST-0217,First-Time,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1327,2026-05-16,CUST-0190,First-Time,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1328,2026-05-29,CUST-0229,First-Time,Amazon,Prepaid,Delivered,CMP-AMZ-SP-01,CRV-AMZ-DIM01,,UTM / Campaign
+ORD-1329,2026-09-23,CUST-0362,Repeat,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1330,2026-09-05,CUST-0336,Repeat,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1331,2026-04-23,CUST-0142,Repeat,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1332,2026-08-22,CUST-0299,First-Time,Website,Prepaid,Delivered,CMP-META-COL-02,CRV-ANANYA-SUNSET,ANANYA15,UTM / Campaign
+ORD-1333,2026-06-05,CUST-0449,First-Time,Website,Prepaid,Delivered,CMP-META-ADV-01,CRV-AGN-16IN,,UTM / Campaign
+ORD-1334,2026-09-22,CUST-0236,First-Time,Myntra,Prepaid,Delivered,,,,Unattributed
+ORD-1335,2026-09-27,CUST-0118,First-Time,Myntra,Prepaid,Delivered,,,,Unattributed
+ORD-1336,2026-05-19,CUST-0256,First-Time,Amazon,COD,Delivered,CMP-AMZ-SP-01,CRV-AMZ-DIM01,,UTM / Campaign
+ORD-1337,2026-04-28,CUST-0062,First-Time,Corporate & Pop-up,Invoice,Delivered,,,,Unattributed
+ORD-1338,2026-07-05,CUST-0318,Repeat,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1339,2026-08-26,CUST-0066,First-Time,Website,Prepaid,Delivered,,,KABIR15,Creator Discount Code
+ORD-1340,2026-05-01,CUST-0358,First-Time,Website,COD,Delivered,CMP-META-STC-03,CRV-STUDIO-SPEC,,UTM / Campaign
+ORD-1341,2026-06-08,CUST-0242,First-Time,Corporate & Pop-up,Invoice,Delivered,,,CORP10,Unattributed
+ORD-1342,2026-06-11,CUST-0231,Repeat,Website,COD,Delivered,CMP-LEGACY-99,CRV-UNKNOWN,,Unmatched Campaign ID
+ORD-1343,2026-05-09,CUST-0243,First-Time,Myntra,COD,Delivered,,,,Unattributed
+ORD-1344,2026-06-16,CUST-0129,First-Time,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1345,2026-09-09,CUST-0050,Repeat,Website,COD,In Transit,CMP-META-COL-02,CRV-ANANYA-SUNSET,,UTM / Campaign
+ORD-1346,2026-08-26,CUST-0295,First-Time,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1347,2026-07-24,CUST-0456,First-Time,Website,Prepaid,Delivered,,,RIYA15,Creator Discount Code
+ORD-1348,2026-07-13,CUST-0435,First-Time,Myntra,COD,Delivered,,,,Unattributed
+ORD-1349,2026-07-23,CUST-0400,First-Time,Myntra,Prepaid,Delivered,,,,Unattributed
+ORD-1350,2026-07-31,CUST-0281,First-Time,Website,Prepaid,Delivered,,,RIYA15,Creator Discount Code
+ORD-1351,2026-05-29,CUST-0127,First-Time,Amazon,Prepaid,Delivered,CMP-AMZ-SP-01,CRV-AMZ-DIM01,,UTM / Campaign
+ORD-1352,2026-09-09,CUST-0384,First-Time,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1353,2026-04-23,CUST-0227,First-Time,Website,Prepaid,Delivered,CMP-META-ADV-01,CRV-RIYA-UGC01,,UTM / Campaign
+ORD-1354,2026-08-04,CUST-0387,First-Time,Website,COD,Delivered,,,ANANYA15,Creator Discount Code
+ORD-1355,2026-06-03,CUST-0084,First-Time,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1356,2026-09-04,CUST-0414,Repeat,Amazon,COD,Delivered,,,,Unattributed
+ORD-1357,2026-05-03,CUST-0367,Repeat,Website,COD,Delivered,CMP-META-ADV-01,CRV-RIYA-UGC01,RIYA15,UTM / Campaign
+ORD-1358,2026-06-08,CUST-0398,First-Time,Website,Prepaid,Delivered,CMP-GOOG-PMX-01,CRV-GOOG-TRV01,,UTM / Campaign
+ORD-1359,2026-07-08,CUST-0395,Repeat,Corporate & Pop-up,Invoice,Delivered,,,,Unattributed
+ORD-1360,2026-07-31,CUST-0200,Repeat,Amazon,Prepaid,Delivered,CMP-AMZ-SP-01,CRV-AMZ-DIM01,,UTM / Campaign
+ORD-1361,2026-06-04,CUST-0247,First-Time,Amazon,COD,Delivered,,,,Unattributed
+ORD-1362,2026-05-13,CUST-0407,First-Time,Website,COD,RTO,,,WELCOME10,Unattributed
+ORD-1363,2026-04-23,CUST-0128,Repeat,Website,COD,Delivered,,,,Unattributed
+ORD-1364,2026-07-01,CUST-0371,Repeat,Website,Prepaid,Delivered,,,ANANYA15,Creator Discount Code
+ORD-1365,2026-06-22,CUST-0375,First-Time,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1366,2026-07-26,CUST-0001,First-Time,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1367,2026-06-22,CUST-0370,First-Time,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1368,2026-06-22,CUST-0057,First-Time,Website,Prepaid,Delivered,CMP-WA-RET-01,CRV-WA-SCHOOL,,UTM / Campaign
+ORD-1369,2026-08-04,CUST-0456,Repeat,Myntra,Prepaid,Delivered,,,,Unattributed
+ORD-1370,2026-09-29,CUST-0030,Repeat,Myntra,COD,RTO,,,,Unattributed
+ORD-1371,2026-05-30,CUST-0273,First-Time,Website,COD,Delivered,,,,Unattributed
+ORD-1372,2026-09-20,CUST-0235,Repeat,Amazon,Prepaid,Delivered,CMP-AMZ-SP-01,CRV-AMZ-DIM01,,UTM / Campaign
+ORD-1373,2026-08-15,CUST-0308,First-Time,Website,Prepaid,Delivered,CMP-WA-RET-01,CRV-WA-SCHOOL,,UTM / Campaign
+ORD-1374,2026-06-01,CUST-0289,First-Time,Website,Prepaid,Delivered,CMP-DELETED-04,CRV-UNKNOWN,,Unmatched Campaign ID
+ORD-1375,2026-08-25,CUST-0293,First-Time,Website,COD,Delivered,CMP-META-ADV-01,CRV-RIYA-UGC01,RIYA15,UTM / Campaign
+ORD-1376,2026-04-20,CUST-0371,First-Time,Website,Prepaid,Delivered,,,KABIR15,Creator Discount Code
+ORD-1377,2026-04-15,CUST-0395,First-Time,Website,Prepaid,Delivered,,,RIYA15,Creator Discount Code
+ORD-1378,2026-06-18,CUST-0269,First-Time,Website,Prepaid,Delivered,CMP-META-COL-02,CRV-ANANYA-SUNSET,ANANYA15,UTM / Campaign
+ORD-1379,2026-08-26,CUST-0259,Repeat,Website,Prepaid,Delivered,,,WELCOME10,Unattributed
+ORD-1380,2026-07-12,CUST-0257,Repeat,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1381,2026-08-13,CUST-0127,Repeat,Website,COD,Delivered,,,KABIR15,Creator Discount Code
+ORD-1382,2026-08-31,CUST-0336,Repeat,Website,COD,Delivered,,,,Unattributed
+ORD-1383,2026-07-05,CUST-0080,First-Time,Amazon,Prepaid,Delivered,CMP-AMZ-SP-01,CRV-AMZ-DIM01,,UTM / Campaign
+ORD-1384,2026-06-13,CUST-0008,First-Time,Website,Prepaid,Delivered,CMP-META-ADV-01,CRV-AGN-16IN,,UTM / Campaign
+ORD-1385,2026-08-19,CUST-0248,First-Time,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1386,2026-06-05,CUST-0088,First-Time,Website,COD,Delivered,,,,Unattributed
+ORD-1387,2026-09-30,CUST-0012,First-Time,Website,Prepaid,Delivered,CMP-META-ADV-01,CRV-AGN-16IN,,UTM / Campaign
+ORD-1388,2026-04-08,CUST-0285,First-Time,Corporate & Pop-up,Invoice,Delivered,,,,Unattributed
+ORD-1389,2026-09-04,CUST-0447,Repeat,Amazon,COD,RTO,CMP-AMZ-SP-01,CRV-AMZ-DIM01,,UTM / Campaign
+ORD-1390,2026-08-17,CUST-0068,First-Time,Website,COD,Delivered,CMP-LEGACY-99,CRV-UNKNOWN,,Unmatched Campaign ID
+ORD-1391,2026-07-15,CUST-0211,Repeat,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1392,2026-07-30,CUST-0365,First-Time,Amazon,COD,Delivered,,,,Unattributed
+ORD-1393,2026-06-09,CUST-0212,First-Time,Website,Prepaid,Delivered,CMP-META-ADV-01,CRV-RIYA-UGC01,RIYA15,UTM / Campaign
+ORD-1394,2026-06-03,CUST-0219,First-Time,Website,COD,Delivered,,,,Unattributed
+ORD-1395,2026-04-10,CUST-0267,First-Time,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1396,2026-09-24,CUST-0265,Repeat,Myntra,Prepaid,Delivered,,,,Unattributed
+ORD-1397,2026-05-05,CUST-0202,First-Time,Website,Prepaid,Delivered,CMP-META-COL-02,CRV-ANANYA-SUNSET,,UTM / Campaign
+ORD-1398,2026-09-30,CUST-0408,First-Time,Website,Prepaid,Delivered,CMP-META-STC-03,CRV-STUDIO-SPEC,,UTM / Campaign
+ORD-1399,2026-06-13,CUST-0321,First-Time,Website,Prepaid,Delivered,,,WELCOME10,Unattributed
+ORD-1400,2026-06-11,CUST-0318,Repeat,Amazon,Prepaid,Delivered,CMP-AMZ-SP-01,CRV-AMZ-DIM01,,UTM / Campaign
+ORD-1401,2026-09-02,CUST-0153,Repeat,Website,COD,RTO,CMP-WA-RET-01,CRV-WA-SCHOOL,,UTM / Campaign
+ORD-1402,2026-07-02,CUST-0019,First-Time,Website,COD,RTO,CMP-META-ADV-01,CRV-AGN-16IN,,UTM / Campaign
+ORD-1403,2026-05-02,CUST-0356,First-Time,Myntra,Prepaid,Delivered,,,,Unattributed
+ORD-1404,2026-07-19,CUST-0312,First-Time,Myntra,COD,Delivered,,,,Unattributed
+ORD-1405,2026-08-06,CUST-0253,First-Time,Myntra,Prepaid,Delivered,,,,Unattributed
+ORD-1406,2026-04-18,CUST-0158,First-Time,Website,Prepaid,Delivered,,,WELCOME10,Unattributed
+ORD-1407,2026-05-20,CUST-0170,First-Time,Myntra,Prepaid,Delivered,,,,Unattributed
+ORD-1408,2026-08-21,CUST-0275,First-Time,Website,Prepaid,Delivered,CMP-GOOG-PMX-01,CRV-GOOG-TRV01,,UTM / Campaign
+ORD-1409,2026-05-31,CUST-0191,First-Time,Website,Prepaid,Delivered,CMP-META-ADV-01,CRV-AGN-16IN,,UTM / Campaign
+ORD-1410,2026-04-07,CUST-0410,First-Time,Website,Prepaid,Delivered,CMP-GOOG-PMX-01,CRV-GOOG-TRV01,,UTM / Campaign
+ORD-1411,2026-08-31,CUST-0447,Repeat,Website,Prepaid,Delivered,CMP-META-COL-02,CRV-ANANYA-SUNSET,,UTM / Campaign
+ORD-1412,2026-05-22,CUST-0099,First-Time,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1413,2026-04-27,CUST-0106,Repeat,Website,Prepaid,Delivered,CMP-WA-RET-01,CRV-WA-SCHOOL,,UTM / Campaign
+ORD-1414,2026-06-26,CUST-0277,First-Time,Website,COD,RTO,,,KABIR15,Creator Discount Code
+ORD-1415,2026-08-31,CUST-0457,First-Time,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1416,2026-09-19,CUST-0415,First-Time,Website,Prepaid,Delivered,,,,Unattributed
+ORD-1417,2026-09-23,CUST-0330,Repeat,Amazon,Prepaid,Delivered,CMP-AMZ-SP-01,CRV-AMZ-DIM01,,UTM / Campaign
+ORD-1418,2026-07-10,CUST-0094,Repeat,Amazon,Prepaid,Delivered,,,,Unattributed
+ORD-1419,2026-06-17,CUST-0273,Repeat,Website,Prepaid,Delivered,CMP-META-ADV-01,CRV-RIYA-UGC01,RIYA15,UTM / Campaign
+ORD-1420,2026-07-23,CUST-0091,First-Time,Website,Prepaid,Delivered,,,,Unattributed
