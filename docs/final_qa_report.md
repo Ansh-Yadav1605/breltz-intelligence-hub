@@ -1,6 +1,10 @@
 # Final QA & Verification Report — Breltz Intelligence Hub
 
-> **Date:** 2026-11-28 | **Seed:** `42` | **Status:** Local Prototype & Automated QA Complete; Awaiting User Authorization for GitHub Push & Streamlit Cloud Deployment
+> **Date:** 2026-11-28 | **Seed:** `42` | **Status:** Complete — Deployed & Verified on GitHub and Streamlit Community Cloud
+
+**Live Links:**
+- **GitHub Repository:** https://github.com/Ansh-Yadav1605/breltz-intelligence-hub
+- **Deployed Streamlit App:** https://breltz-intelligence-app-dinzzox7jhj5qufjaxqiag.streamlit.app/
 
 ---
 
@@ -40,7 +44,11 @@
 
 ---
 
-## 4. Remaining Deployment Gate (Pending User Authorization)
+## 4. Live Hosted Deployment Verification (`https://breltz-intelligence-app-dinzzox7jhj5qufjaxqiag.streamlit.app/`)
 
-- **GitHub Repository Creation / Push:** Not yet executed (two GitHub CLI accounts are present locally: `priyanka-gupta169` active and `Ansh-Yadav1605` inactive; awaiting user confirmation of target account, repository name, and visibility).
-- **Streamlit Community Cloud Live URL:** Not yet deployed or tested until the repository is pushed and authorized on [share.streamlit.io](https://share.streamlit.io).
+- **GitHub Repository (`Ansh-Yadav1605/breltz-intelligence-hub`):** Public `main` branch (`48` files); clean `git archive` checkout passed `42/42` `pytest` tests in `5.30s` with zero `.env`, `.streamlit/secrets.toml`, or original client discovery files.
+- **Streamlit Community Cloud Live Check (Headless Chrome `1440×900`):**
+  - Sidebar confirmed live **`AI Engine: Groq (openai/gpt-oss-20b) + Fallback`**.
+  - Top banner **`SYNTHETIC DEMO DATA — NOT ACTUAL BRELTZ BUSINESS DATA`** visible.
+  - All **7 modules** (`Executive Overview`, `Marketing Intelligence`, `Customer & Return Intelligence`, `Product & Channel Intelligence`, `AI Insights & Actions`, `Data Workspace & Quality`, `AI Evaluation`) rendered with **`0` Streamlit exceptions**, **`0` page errors**, and **`False` horizontal overflow**.
+  - Interactive filtering (`Website` → `229 orders`) and `Reset Filters` (`420 orders`) verified live on the hosted URL.
